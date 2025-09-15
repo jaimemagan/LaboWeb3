@@ -1,0 +1,56 @@
+:root {
+    --blue: #1e90ff;
+    --white: #ffffff;
+    --pink: #E12AFB;
+    --dark-gray: #333;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: var(--white);
+    color: var(--dark-gray);
+}
+
+.box {
+    display: flex;
+    background-color: var(--pink);
+    padding: 10px;
+    margin: 20px 0;
+    border-radius: 8px;
+}
+
+.box div {
+    margin: 10px 5px;
+    border-radius: 8px;
+    padding: 5px;
+    background-color: var(--blue);
+    color: var(--white);
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-wrap {
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.flex-grow div {
+    flex-grow: 4;
+}
+
+.flex-grow div:first-child {
+    flex-grow: 12;
+}
+
+.width-based div {
+    width: 33%;
+}
+
+.width-based div:first-child {
+    width: 64%;
+}

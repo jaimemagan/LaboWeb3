@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Flexbox</title>
+    <link rel="stylesheet" href="CSS2.css">
+</head>
+<body>
+    <h1>Ejercicio 2: Flexbox</h1>
+    
+    <h2>Flexbox básico (dirección row por defecto)</h2>
+    <div class="box">
+        <div>One</div>
+        <div>Two</div>
+        <div>Three<br>has<br>extra<br>text</div>
+    </div>
+
+    <h2>Flexbox con dirección column</h2>
+    <div class="box flex-column">
+        <div>One</div>
+        <div>Two</div>
+        <div>Three<br>has<br>extra<br>text</div>
+    </div>
+
+    <h2>Flexbox con flex-wrap</h2>
+    <div class="box flex-wrap">
+        <div>One</div>
+        <div>Two</div>
+        <div>Three<br>has<br>extra<br>text</div>
+        <div>Four</div>
+        <div>Five</div>
+    </div>
+
+    <h2>Flexbox con flex-grow</h2>
+    <div class="box flex-grow">
+        <div>One (flex-grow: 12)</div>
+        <div>Two (flex-grow: 4)</div>
+        <div>Three (flex-grow: 4)<br>has<br>extra<br>text</div>
+    </div>
+
+    <h2>Flexbox con width específico</h2>
+    <div class="box width-based">
+        <div>One (width: 64%)</div>
+        <div>Two (width: 33%)</div>
+        <div>Three (width: 33%)<br>has<br>extra<br>text</div>
+    </div>
+</body>
+</html>
